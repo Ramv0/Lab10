@@ -1,0 +1,23 @@
+# Smart Task Manager
+
+## Description
+This project is a Smart Task Manager that allows users to manage tasks and check weather safety using reactive programming (Mono & Flux).
+
+## Features
+- Add, edit, and delete tasks
+- View tasks in a table
+- Check weather safety for tasks
+- Uses reactive programming (Reactor)
+
+## How to Run
+1. Open the project in your IDE
+2. Run MainApp.java
+3. The GUI will open
+
+## Weather API
+This project currently uses mock weather data for demonstration.
+
+## Example Usage
+```java
+TaskManager manager = new DefaultTaskManager(new DefaultTaskService(), new DefaultSchedulePlanner());
+manager.addTask(new Task(1, "Outdoor Task", true)).subscribe();
